@@ -1,0 +1,14 @@
+{
+  "name": "library-management-system-lld",
+  "version": "1.0.0",
+  "description": "Low-level design of a Library Management System's core components in JavaScript, demonstrating Factory, Strategy, Observer and dependency injection.",
+  "type": "module",
+  "main": "src/composition.js",
+  "scripts": {
+    "demo": "node src/demo.js",
+    "start": "node src/demo.js",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "keywords": ["low-level-design", "design-patterns", "factory", "strategy", "observer", "dependency-injection"],
+  "license": "MIT"
+}
